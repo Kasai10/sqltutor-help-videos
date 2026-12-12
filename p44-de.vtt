@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.844 --> 00:00:01.961
+Das ist eine Aufgabe.
+
+00:00:01.961 --> 00:00:06.633
+Oben siehst du den Titel, die Woche, die Themen und deinen Stand bei dieser Aufgabe.
+
+00:00:07.272 --> 00:00:08.631
+Lies zuerst die Aufgabe.
+
+00:00:08.631 --> 00:00:13.479
+Dort steht, welche Spalten deine Abfrage liefern soll, und in welcher Reihenfolge.
+
+00:00:14.365 --> 00:00:16.017
+Schreib dein SQL in den Editor.
+
+00:00:16.017 --> 00:00:18.895
+Schema zeigen listet dir die Tabellen und Spalten auf.
+
+00:00:18.895 --> 00:00:22.242
+Hier fehlt absichtlich die Verknüpfung der beiden Tabellen.
+
+00:00:22.876 --> 00:00:26.185
+Ausführen zeigt dir rechts das Ergebnis, ohne es zu bewerten.
+
+00:00:26.185 --> 00:00:28.463
+Jede Abteilung hat denselben Durchschnitt.
+
+00:00:28.463 --> 00:00:31.499
+Da stimmt etwas nicht.
+
+00:00:32.136 --> 00:00:33.664
+Abgeben prüft deine Antwort.
+
+00:00:33.664 --> 00:00:38.140
+Ist sie falsch, erklärt dir der KI-Tutor im Reiter Feedback, wo das Problem liegt.
+
+00:00:38.140 --> 00:00:44.173
+Die Lösung verrät er dir nicht.
+
+00:00:44.808 --> 00:00:47.346
+Unter Hinweise bekommst du Hilfe in drei Stufen.
+
+00:00:47.346 --> 00:00:55.572
+Erst einen kleinen Hinweis, wo du suchen solltest, dann das Konzept, das du brauchst, zuletzt den Aufbau der Lösung.
+
+00:00:56.207 --> 00:00:57.381
+Hol dir einen Hinweis.
+
+00:00:57.381 --> 00:01:06.363
+Die nächste Stufe gibt es erst, wenn du den Hinweis in deiner Abfrage ausprobiert hast.
+
+00:01:06.999 --> 00:01:09.324
+Unter Tutor fragt nach erklärt der Tutor nichts.
+
+00:01:09.324 --> 00:01:13.925
+Er stellt dir Fragen, damit du den Fehler selbst findest.
+
+00:01:14.558 --> 00:01:16.652
+Stell mir eine Frage startet das Gespräch.
+
+00:01:16.652 --> 00:01:25.306
+Deine Antwort schreibst du in das Feld unter der Frage, dann fragt der Tutor weiter.
+
+00:01:25.940 --> 00:01:35.536
+Abfrage erklären beschreibt in wenigen Punkten, was deine Abfrage tut, ohne sie auszuführen.
+
+00:01:36.417 --> 00:01:38.814
+Mit diesen Hilfen verbesserst du deine Abfrage.
+
+00:01:38.814 --> 00:01:42.077
+Jetzt sind die Tabellen über die Abteilungsnummer verknüpft.
+
+00:01:42.710 --> 00:01:43.821
+Noch einmal abgeben.
+
+00:01:43.821 --> 00:01:49.618
+Diesmal stimmt das Ergebnis, und die Aufgabe ist als gelöst markiert.
+
+00:01:50.508 --> 00:01:54.596
+Unter jeder Antwort des KI-Tutors kannst du sagen, ob sie dir geholfen hat.
+
+00:01:54.596 --> 00:01:58.019
+Und hier unter dem Editor steht kurz, was jeder Button tut.

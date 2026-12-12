@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.848 --> 00:00:02.232
+Here you edit a task.
+
+00:00:02.232 --> 00:00:06.385
+It belongs to an exercise schema; Show schema lists its tables.
+
+00:00:06.385 --> 00:00:10.549
+The type says whether a query or a data change is asked for.
+
+00:00:11.195 --> 00:00:13.463
+Title and task text exist per language.
+
+00:00:13.463 --> 00:00:16.692
+Name the columns the result should have in the text.
+
+00:00:17.582 --> 00:00:20.193
+Then topics, difficulty, week and status.
+
+00:00:20.193 --> 00:00:22.358
+Students only see published tasks.
+
+00:00:22.358 --> 00:00:26.387
+And you decide whether the order of rows and columns counts.
+
+00:00:27.524 --> 00:00:29.618
+The reference query is your solution.
+
+00:00:29.618 --> 00:00:30.863
+Students never see it.
+
+00:00:30.863 --> 00:00:33.449
+The app compares every submission with it.
+
+00:00:34.088 --> 00:00:39.240
+Test reference query runs it and shows you what it returns.
+
+00:00:40.133 --> 00:00:43.433
+At the bottom you see the task the way students see it.
+
+00:00:43.433 --> 00:00:47.062
+Check and save tests the reference query again and saves.

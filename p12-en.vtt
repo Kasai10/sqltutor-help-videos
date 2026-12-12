@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.849 --> 00:00:02.271
+This is the course page.
+
+00:00:02.271 --> 00:00:05.055
+At the top are the course title and its status.
+
+00:00:05.055 --> 00:00:08.754
+Here you publish a draft, or archive the course at the end.
+
+00:00:09.399 --> 00:00:15.280
+In the Tasks tab you create new tasks, add weeks, or import tasks from a CSV file.
+
+00:00:15.922 --> 00:00:17.784
+Each week has a release time.
+
+00:00:17.784 --> 00:00:20.416
+Students only see its tasks from then on.
+
+00:00:20.416 --> 00:00:23.000
+Edit week changes its title and time.
+
+00:00:23.641 --> 00:00:29.739
+For each task you can edit it, test it as a student, move it to another week, or remove it from the course.
+
+00:00:29.739 --> 00:00:32.171
+Drag the handle on the left to move it.
+
+00:00:32.818 --> 00:00:37.049
+Under Students and invites you find the invite link and the course code.
+
+00:00:37.049 --> 00:00:40.895
+Students join with either of them.
+
+00:00:41.534 --> 00:00:44.932
+Progress shows how the course is getting on, without names.
+
+00:00:44.932 --> 00:00:51.618
+How many students are on track, how much is solved on average, and the success rate.
+
+00:00:52.505 --> 00:00:56.635
+Below are the topics with the most problems and the most common mistakes.
+
+00:00:57.662 --> 00:01:01.621
+And here the hardest tasks and which mistake is typical for which task.
+
+00:01:01.621 --> 00:01:04.506
+So you see what to go over again in the lecture.
+
+00:01:05.530 --> 00:01:15.100
+Under Feedback you see how students rated the AI tutor's answers, per task and per mistake category, and what they wrote about them.
+
+00:01:15.741 --> 00:01:18.554
+Under AI key you add your own key for the course.
+
+00:01:18.554 --> 00:01:26.143
+Then feedback and hints for your students run through your account instead of the app's default key.

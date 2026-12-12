@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.971 --> 00:00:03.535
+Here you upload your own exercise schema.
+
+00:00:03.535 --> 00:00:08.491
+Give it a name and paste a script with only CREATE TABLE, INSERT and COMMIT.
+
+00:00:09.135 --> 00:00:12.692
+Upload installs the script in its own sealed-off database.
+
+00:00:12.692 --> 00:00:17.678
+Afterwards you see every statement with its result, and the tables it created.

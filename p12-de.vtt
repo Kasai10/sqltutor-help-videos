@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.846 --> 00:00:02.105
+Das ist die Kursseite.
+
+00:00:02.105 --> 00:00:04.395
+Oben stehen Titel und Status des Kurses.
+
+00:00:04.395 --> 00:00:08.436
+Hier gibst du einen Entwurf frei oder archivierst den Kurs am Ende.
+
+00:00:09.079 --> 00:00:15.904
+Im Reiter Aufgaben legst du neue Aufgaben an, fügst Wochen hinzu oder importierst Aufgaben aus einer CSV-Datei.
+
+00:00:16.541 --> 00:00:18.532
+Jede Woche hat einen Freigabezeitpunkt.
+
+00:00:18.532 --> 00:00:21.084
+Erst ab dann sehen die Studierenden ihre Aufgaben.
+
+00:00:21.084 --> 00:00:23.947
+Mit Woche bearbeiten änderst du Titel und Zeitpunkt.
+
+00:00:24.586 --> 00:00:30.336
+Pro Aufgabe kannst du sie bearbeiten, als Student testen, in eine andere Woche verschieben oder aus dem Kurs nehmen.
+
+00:00:30.336 --> 00:00:33.070
+Am Griff links ziehst du sie an eine andere Stelle.
+
+00:00:33.713 --> 00:00:38.174
+Unter Studierende und Einladungen findest du den Einladungslink und den Kurscode.
+
+00:00:38.174 --> 00:00:42.448
+Mit einem davon treten die Studierenden bei.
+
+00:00:43.088 --> 00:00:46.381
+Der Fortschritt zeigt, wie der Kurs vorankommt, ohne Namen.
+
+00:00:46.381 --> 00:00:52.472
+Wie viele im Plan sind, wie viel im Schnitt gelöst ist und die Erfolgsquote.
+
+00:00:53.374 --> 00:00:57.702
+Darunter siehst du die Themen mit den meisten Problemen und die häufigsten Fehler.
+
+00:00:58.721 --> 00:01:03.250
+Und hier die schwierigsten Aufgaben und welcher Fehler bei welcher Aufgabe typisch ist.
+
+00:01:03.250 --> 00:01:07.102
+So siehst du, was du in der Vorlesung noch einmal aufgreifen solltest.
+
+00:01:08.114 --> 00:01:18.722
+Unter Feedback siehst du, wie die Studierenden die Antworten des KI-Tutors bewertet haben, pro Aufgabe und pro Fehlerkategorie, und was sie dazu geschrieben haben.
+
+00:01:19.363 --> 00:01:22.772
+Unter KI-Schlüssel hinterlegst du einen eigenen Schlüssel für den Kurs.
+
+00:01:22.772 --> 00:01:30.088
+Dann laufen Feedback und Hinweise für deine Studierenden über dein Konto statt über den Standardschlüssel der App.

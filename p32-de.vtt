@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.963 --> 00:00:03.323
+Hier lädst du ein eigenes Übungsschema hoch.
+
+00:00:03.323 --> 00:00:08.086
+Gib ihm einen Namen und füge ein Skript ein, nur mit CREATE TABLE, INSERT und COMMIT.
+
+00:00:08.725 --> 00:00:13.013
+Hochladen installiert das Skript in einer eigenen, abgeschotteten Datenbank.
+
+00:00:13.013 --> 00:00:17.786
+Danach siehst du jede Anweisung mit ihrem Ergebnis und die entstandenen Tabellen.

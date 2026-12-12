@@ -1,0 +1,277 @@
+{
+  "pages": {
+    "1": {
+      "page": 1,
+      "version": "5c2f4487a4c8",
+      "major": true,
+      "apxHash": "c62cb31517cb34606c948cf43feafc4ce70006f4bac2f768d0acb1181d07d509",
+      "langs": {
+        "de": {
+          "seconds": 67,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 52,
+          "recorded": true
+        }
+      }
+    },
+    "10": {
+      "page": 10,
+      "version": "59c30b9d8e25",
+      "major": false,
+      "apxHash": "2c230a0da2c1706eaebf683790ced85bdf1dc7121c4bd790e6974ce38502806f",
+      "langs": {
+        "de": {
+          "seconds": 33,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 30,
+          "recorded": true
+        }
+      }
+    },
+    "11": {
+      "page": 11,
+      "version": "4bb94be3e041",
+      "major": false,
+      "apxHash": "275cbc546a8a9b27d882f239f9ae7a36a78819eac41b49217754c299e6d328da",
+      "langs": {
+        "de": {
+          "seconds": 14,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 13,
+          "recorded": true
+        }
+      }
+    },
+    "12": {
+      "page": 12,
+      "version": "279dacf0fbd3",
+      "major": false,
+      "apxHash": "7ad16780d297c08435a709efeb793b6b3e7269b5bbd6774f2364af45ce1c28fc",
+      "langs": {
+        "de": {
+          "seconds": 91,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 87,
+          "recorded": true
+        }
+      }
+    },
+    "20": {
+      "page": 20,
+      "version": "2273d3912591",
+      "major": false,
+      "apxHash": "b64c91529a90f917473741d3ead4af93851762704a58a5059f7df3f62cc84a1b",
+      "langs": {
+        "de": {
+          "seconds": 21,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 20,
+          "recorded": true
+        }
+      }
+    },
+    "31": {
+      "page": 31,
+      "version": "57b965189674",
+      "major": false,
+      "apxHash": "4a28435a42688b3b5cafe3f52bfbe97002a026c84d6daf86a9fff3254fef16de",
+      "langs": {
+        "de": {
+          "seconds": 18,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 19,
+          "recorded": true
+        }
+      }
+    },
+    "32": {
+      "page": 32,
+      "version": "25b8e5afd08b",
+      "major": false,
+      "apxHash": "a5f28f9f6a795f1084532107dc9bb48d04777f56cf14f11e85a5cf849dbcf11b",
+      "langs": {
+        "de": {
+          "seconds": 19,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 19,
+          "recorded": true
+        }
+      }
+    },
+    "40": {
+      "page": 40,
+      "version": "2f0b007e617d",
+      "major": false,
+      "apxHash": "06c5923b6b36906ed4cd48b8b5d3a865d99a603ac4ce26b18538789b2b4ee1a6",
+      "langs": {
+        "de": {
+          "seconds": 15,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 15,
+          "recorded": true
+        }
+      }
+    },
+    "41": {
+      "page": 41,
+      "version": "c8e8d7b34003",
+      "major": false,
+      "apxHash": "49851a7083828e0b7781f2ca1adc9acfff96cb5fbfafbec534125cb3793aca4c",
+      "langs": {
+        "de": {
+          "seconds": 51,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 48,
+          "recorded": true
+        }
+      }
+    },
+    "42": {
+      "page": 42,
+      "version": "0567d48a3c6d",
+      "major": false,
+      "apxHash": "fc990f2439443866c2dba7323e28f317b37af75963fa2903ed6e87ee8d3eefbf",
+      "langs": {
+        "de": {
+          "seconds": 28,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 27,
+          "recorded": true
+        }
+      }
+    },
+    "43": {
+      "page": 43,
+      "version": "6acc77025131",
+      "major": false,
+      "apxHash": "7e7ae163c3e0c74054907ea5d61727ca11c6b36645734889a3ead745d9a2591c",
+      "langs": {
+        "de": {
+          "seconds": 18,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 17,
+          "recorded": true
+        }
+      }
+    },
+    "44": {
+      "page": 44,
+      "version": "fa551a9160d1",
+      "major": true,
+      "apxHash": "65995bdfc0576d525dbbaf3319573e4816c9030d8888935ab941bb338f259e84",
+      "langs": {
+        "de": {
+          "seconds": 119,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 119,
+          "recorded": true
+        }
+      }
+    },
+    "50": {
+      "page": 50,
+      "version": "f9df98ab3163",
+      "major": false,
+      "apxHash": "4df4002a31411a372caa4b05776448ed261dc613ea15af4bbc7be735c71eb3bb",
+      "langs": {
+        "de": {
+          "seconds": 41,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 40,
+          "recorded": true
+        }
+      }
+    },
+    "60": {
+      "page": 60,
+      "version": "b2900f337344",
+      "major": false,
+      "apxHash": "69082e3ead0125b3009e4bc9ed66f05973ce1c65e9e007f15894bfe8958dd0e1",
+      "langs": {
+        "de": {
+          "seconds": 40,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 40,
+          "recorded": true
+        }
+      }
+    },
+    "61": {
+      "page": 61,
+      "version": "96f2cca330fb",
+      "major": false,
+      "apxHash": "fbcc32d10cad747f256d96af3f49ef7557c35212958f14dbcabcf2513b27721a",
+      "langs": {
+        "de": {
+          "seconds": 30,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 31,
+          "recorded": true
+        }
+      }
+    },
+    "62": {
+      "page": 62,
+      "version": "92dec9127dde",
+      "major": false,
+      "apxHash": "ff2da8aa2d526467839d682e0d5fde087ac5ed89637a28b206c235248dd0565e",
+      "langs": {
+        "de": {
+          "seconds": 35,
+          "recorded": true
+        },
+        "en": {
+          "seconds": 33,
+          "recorded": true
+        }
+      }
+    },
+    "63": {
+      "page": 63,
+      "version": "2b5f781c86ad",
+      "major": false,
+      "apxHash": "d9607a42a36e601f96c7d1e28b55d3573a8e77749223d620f38d1b7fb7e50c12",
+      "langs": {
+        "en": {
+          "seconds": 67,
+          "recorded": true
+        },
+        "de": {
+          "seconds": 71,
+          "recorded": true
+        }
+      }
+    }
+  },
+  "generated": "2026-12-12T13:22:02.940Z"
+}

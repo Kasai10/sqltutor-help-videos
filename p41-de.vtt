@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.840 --> 00:00:02.674
+Hier bearbeitest du eine Aufgabe.
+
+00:00:02.674 --> 00:00:04.508
+Sie gehört zu einem Übungsschema.
+
+00:00:04.508 --> 00:00:06.786
+Schema zeigen listet dessen Tabellen auf.
+
+00:00:06.786 --> 00:00:10.661
+Der Typ sagt, ob eine Abfrage oder eine Datenänderung gefragt ist.
+
+00:00:11.425 --> 00:00:13.730
+Titel und Aufgabentext gibt es pro Sprache.
+
+00:00:13.730 --> 00:00:16.671
+Nenne im Text die Spalten, die herauskommen sollen.
+
+00:00:17.556 --> 00:00:20.592
+Dazu kommen Themen, Schwierigkeit, Woche und Status.
+
+00:00:20.592 --> 00:00:23.628
+Nur veröffentlichte Aufgaben sehen die Studierenden.
+
+00:00:23.628 --> 00:00:27.752
+Und du legst fest, ob die Reihenfolge von Zeilen und Spalten zählt.
+
+00:00:28.757 --> 00:00:30.676
+Die Referenzabfrage ist deine Lösung.
+
+00:00:30.676 --> 00:00:32.284
+Die Studierenden sehen sie nie.
+
+00:00:32.284 --> 00:00:34.509
+Mit ihr vergleicht die App jede Abgabe.
+
+00:00:35.144 --> 00:00:40.945
+Referenzabfrage testen führt sie aus und zeigt dir, was sie liefert.
+
+00:00:41.832 --> 00:00:45.402
+Ganz unten siehst du die Aufgabe so, wie die Studierenden sie sehen.
+
+00:00:45.402 --> 00:00:49.491
+Prüfen und speichern testet die Referenzabfrage noch einmal und speichert.

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.848 --> 00:00:02.993
+Here you import many tasks at once.
+
+00:00:02.993 --> 00:00:06.302
+For the Company schema there is a ready-made task set.
+
+00:00:06.302 --> 00:00:08.713
+One click loads it into your course.
+
+00:00:09.356 --> 00:00:12.782
+Or you choose a schema and upload your own CSV file.
+
+00:00:12.782 --> 00:00:16.208
+Every row is checked by running its reference query.
+
+00:00:16.208 --> 00:00:19.251
+Afterwards you see the result for each row.
+
+00:00:20.393 --> 00:00:23.789
+Below you see which columns the file needs, with examples.
+
+00:00:23.789 --> 00:00:26.105
+You can download the empty template.

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.838 --> 00:00:03.297
+Hier importierst du viele Aufgaben auf einmal.
+
+00:00:03.297 --> 00:00:06.451
+Für das Company-Schema gibt es einen fertigen Aufgabensatz.
+
+00:00:06.451 --> 00:00:08.475
+Ein Klick lädt ihn in deinen Kurs.
+
+00:00:09.120 --> 00:00:12.960
+Oder du wählst ein Schema und lädst deine eigene CSV-Datei hoch.
+
+00:00:12.960 --> 00:00:17.040
+Jede Zeile wird geprüft, indem ihre Referenzabfrage ausgeführt wird.
+
+00:00:17.040 --> 00:00:19.651
+Danach siehst du das Ergebnis pro Zeile.
+
+00:00:20.802 --> 00:00:24.272
+Darunter steht, welche Spalten die Datei braucht, mit Beispielen.
+
+00:00:24.272 --> 00:00:26.722
+Die leere Vorlage kannst du herunterladen.
